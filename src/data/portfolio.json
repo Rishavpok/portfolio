@@ -1,0 +1,74 @@
+{
+  "personal": {
+    "name": "Rishav Pokharel",
+    "title": "Mid-Level Angular Developer",
+    "location": "Kathmandu, Nepal",
+    "phone": "+977-9863846811",
+    "email": "rishavpokharel98@gmail.com",
+    "linkedin": "https://linkedin.com/in/rishavpokharel98",
+    "github": "https://github.com/rishavpokharel",
+    "summary": "Results-driven Mid-Level Angular Developer with 4+ years of hands-on experience architecting and delivering scalable, high-performance web applications for diverse global clients. Proven track record of leading full-cycle frontend development using Angular, Ionic, and modern JavaScript ecosystems."
+  },
+  "skills": {
+    "frontend": ["Angular (v2–17+)", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "SCSS", "RxJS", "Angular CLI"],
+    "mobile": ["Ionic Framework"],
+    "backend": ["Node.js", "Express.js"],
+    "database": ["MongoDB"],
+    "tools": ["Git", "GitHub", "Agile/Scrum", "Code Reviews", "UI/UX Implementation", "Version Migration"]
+  },
+  "experience": [
+    {
+      "role": "Mid-Level Angular Developer",
+      "company": "Studio Matrix",
+      "period": "January 2023 – Present",
+      "location": "Remote / Kathmandu, Nepal",
+      "highlights": [
+        "Architected and delivered feature-rich, high-performance web applications in Angular for multiple international clients.",
+        "Led new feature implementation across existing large-scale Angular projects.",
+        "Designed and built pixel-perfect, responsive UIs using HTML5 and SCSS.",
+        "Spearheaded Angular and Ionic version migration projects.",
+        "Mentored interns and junior developers.",
+        "Actively participated in agile ceremonies."
+      ]
+    },
+    {
+      "role": "Angular Developer",
+      "company": "New IT Venture",
+      "period": "December 2021 – January 2023",
+      "location": "Kathmandu, Nepal",
+      "highlights": [
+        "Led end-to-end development of a dynamic recruitment web portal.",
+        "Developed a live streaming web application for DartsLive (dartslive.tv).",
+        "Collaborated with cross-functional teams to gather requirements and define architecture."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Recruitment Web Portal",
+      "description": "A dynamic recruitment portal enabling seamless candidate applications and streamlined HR workflows.",
+      "tech": ["Angular", "SCSS", "Node.js", "MongoDB"],
+      "link": "#",
+      "github": "#"
+    },
+    {
+      "title": "DartsLive (dartslive.tv)",
+      "description": "A live streaming web application delivering a smooth and interactive video streaming experience for global users.",
+      "tech": ["Angular", "RxJS", "WebSockets"],
+      "link": "https://dartslive.tv",
+      "github": "#"
+    },
+    {
+      "title": "Ionic Mobile App Migration",
+      "description": "Spearheaded the migration of legacy Ionic/Angular mobile apps to modern versions, ensuring backward compatibility.",
+      "tech": ["Ionic", "Angular", "TypeScript"],
+      "link": "#",
+      "github": "#"
+    }
+  ],
+  "education": {
+    "degree": "BSc. Computer Science and Information Technology (BSc. CSIT)",
+    "institution": "Trinity International College, Kathmandu",
+    "period": "2016 – 2020"
+  }
+}
